@@ -1,0 +1,10 @@
+﻿*.pth
+*.csv
+*.pt
+*.ckpt
+data/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
